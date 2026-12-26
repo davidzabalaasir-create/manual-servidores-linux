@@ -5,6 +5,8 @@ Manual de formación para montar **desde cero** un servidor Linux (Ubuntu Server
 - **Leer en la web:** https://davidzabalaasir-create.github.io/manual-servidores-linux/
 - **Descargar:** [PDF](docs/descargas/Manual_Administracion_Servidores_Linux.pdf) · [Word](docs/descargas/Manual_Administracion_Servidores_Linux.docx)
 
+![Portada del manual en la web, con el índice de módulos](.github/captura.webp)
+
 ## Contenido
 
 | Módulo | Tema |
@@ -65,3 +67,7 @@ manual-servidores-linux/
 │   └── descargas/              PDF y Word del manual
 └── .github/workflows/          publicación automática
 ```
+
+## Licencia
+
+© 2026 David Zabala. Este manual se publica bajo licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](LICENSE): puedes compartirlo y adaptarlo si citas al autor.
